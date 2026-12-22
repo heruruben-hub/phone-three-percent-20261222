@@ -13,6 +13,8 @@ ENTRY = (
 def main() -> None:
     if not 1 <= len(ENTRY) <= 140 or not ENTRY.strip():
         raise ValueError("Entry must contain 1 to 140 non-blank characters")
+    if "\n" in ENTRY or "\r" in ENTRY:
+        raise ValueError("Entry must be a single line")
 
     output_dir = Path(
         os.environ.get("MAKEFUN_OUTPUT_DIR")

@@ -1,7 +1,8 @@
 # Your Phone at 3%: A One-Line Comedy Contest
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--caizhaoqing1028--hash--your--phone--at--3--a--one--line--1002542b-blue)](https://make.fun/c/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![rank/reward](https://img.shields.io/badge/rank%2Freward-heruruben--hub%2Fphone--three--percent--20261222-green)](https://github.com/heruruben-hub/phone-three-percent-20261222)
+[![make.fun · u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/heruruben-hub/phone-three-percent-20261222/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/heruruben-hub/phone-three-percent-20261222/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
 An original one-line comedy entry spoken by a phone whose battery has just
 hit 3%. The program validates that the sentence is between 1 and 140
